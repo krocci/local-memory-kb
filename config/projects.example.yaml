@@ -1,0 +1,22 @@
+# Optional explicit project directory registry.
+# When auto_discover_projects is enabled (default), any unregistered Git repo or
+# working directory is automatically assigned a project_id from its folder name.
+# Add entries here when you want custom scopes, aliases, multiple paths, or
+# cross-project related_entities.
+version: 1
+projects:
+  - project_id: my-web-app
+    name: My Web App
+    scope: dev
+    visibility: project
+    entity_id: my-web-app
+    roots:
+      - D:/Projects/my-web-app
+    historical_roots: []
+    exclude_paths:
+      - node_modules/**
+      - dist/**
+      - .knowledge/local/**
+    related_entities:
+      - postgres
+      - redis

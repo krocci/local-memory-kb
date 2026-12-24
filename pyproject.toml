@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-memory-kb"
+version = "0.1.0"
+description = "Zero-dependency local-first memory & knowledge base for Codex, Claude Code, and Antigravity."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+zst = ["zstandard>=0.22.0"]
+
+[project.scripts]
+local-kb = "local_kb.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["local_kb*"]

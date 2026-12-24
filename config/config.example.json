@@ -1,0 +1,37 @@
+{
+  "data_dir": "~/.local-memory-kb/data",
+  "db_path": "~/.local-memory-kb/data/kb.sqlite",
+  "queue_db_path": "~/.local-memory-kb/data/hook_queue.sqlite",
+  "projects_registry": "~/.local-memory-kb/projects.yaml",
+  "auto_discover_projects": true,
+  "default_scopes": ["ops", "dev", "personal"],
+  "default_visibility": "personal",
+  "embedder": {
+    "provider": "none",
+    "model": "text-embedding-3-small",
+    "dims": 1536,
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "ollama_base_url": "http://127.0.0.1:11434",
+    "ollama_model": "bge-m3",
+    "cf_account_id": "",
+    "cf_api_token": "",
+    "cf_model": "@cf/baai/bge-m3",
+    "timeout": 15.0
+  },
+  "extractor": {
+    "enabled": false,
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "primary_model": "gpt-4o-mini",
+    "review_model": "",
+    "strict_json_schema": true,
+    "timeout": 90.0,
+    "pace_seconds": 1.0,
+    "max_rpm": 20
+  },
+  "http": {
+    "host": "127.0.0.1",
+    "port": 18910
+  }
+}
